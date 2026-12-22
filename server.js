@@ -11,7 +11,8 @@ const allowedOrigins = [
   "http://localhost:5173",
   "https://acc.aminoid.in",
   "https://accountantcrm-frontend.vercel.app",
-  "https://accountingcrm-frontend.onrender.com"
+  "https://accountingcrm-frontend.onrender.com",
+  "https://accountingcrm-frontend-ecu9.onrender.com"
 ];
 
 app.use(cors({
